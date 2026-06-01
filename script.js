@@ -61,3 +61,6 @@ swiperAnimation()
 page4Animation()
 menuAnimation()
 loaderAnimation()
+
+//Kya Haal Hai Mitro
+//Sab Badiya 
